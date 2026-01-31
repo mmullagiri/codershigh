@@ -1,7 +1,7 @@
 import time
 
 def main():
-    with open("ten_million_phones.txt", 'r') as file:
+    with open("C:/codershigh/ten_million_phones.txt", 'r') as file:
         numbers = [int(line.strip()) for line in file]
         num_store = 100000000*[0]
         print ("Done")
